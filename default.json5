@@ -6,6 +6,7 @@
   "dependencyDashboard": true,
   "timezone": "Asia/Tokyo",
   "schedule": "before 6am on saturday",
+  "minimumReleaseAge": "7 days",
   "reviewers": [
     "@snhr-1019"
   ],
